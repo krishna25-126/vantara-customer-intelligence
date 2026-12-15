@@ -10,11 +10,20 @@ venv/
 .DS_Store
 Thumbs.db
 
+# Track the small processed artifacts the dashboard reads
+# (raw data stays out; 43 MB Excel does not belong in git)
 data/interim/*
 data/processed/*
 !data/interim/.gitkeep
 !data/processed/.gitkeep
-
+!data/interim/transactions_clean.parquet
+!data/processed/customer_features.parquet
+!data/processed/customer_modeling.parquet
+!data/processed/customer_segments.parquet
+!data/processed/customer_anomalies.parquet
+!data/processed/churn_train.parquet
+!data/processed/churn_val.parquet
+!data/processed/churn_test.parquet
 models_artifacts/*.joblib
 models_artifacts/*.pkl
 models_artifacts/*.h5
