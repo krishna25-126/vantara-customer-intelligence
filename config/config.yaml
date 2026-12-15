@@ -1,0 +1,21 @@
+project:
+  name: Vantara Customer Intelligence
+  seed: 42
+
+paths:
+  raw_data: data/raw/online_retail_II.parquet
+  interim_dir: data/interim
+  processed_dir: data/processed
+  models_dir: models_artifacts
+  reports_dir: reports
+
+data:
+  churn_days: 90
+  clv_horizon_days: 365
+
+modeling:
+  train_split: 0.70
+  val_split: 0.15
+  test_split: 0.15
+  churn_target_auc: 0.80
+  clv_target_r2: 0.60
