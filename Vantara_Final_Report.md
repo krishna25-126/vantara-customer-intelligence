@@ -14,7 +14,7 @@ Live dashboard: https://vantara-customer-intelligence.streamlit.app/ (local: `st
 
 Source code: github.com/krishna25-126/vantara-customer-intelligence
 
-
+Live dashboard: https://vantara-customer-intelligence-0.streamlit.app/
 
 \---
 
